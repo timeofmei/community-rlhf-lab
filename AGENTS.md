@@ -62,7 +62,15 @@ uv run pytest
 uv run python -m <module>
 ```
 
-Git commit 信息使用中文，简短说明本次改动的目的和范围。
+Git commit 信息使用中文，并写得具体一些。至少说明本次改动的目的和范围；如果有验证，也写明验证方式。优先使用类似格式：
+
+```text
+完善实验报告路径与笔记同步约定
+
+- 将报告产物统一放到 note/实验报告
+- 增加 WSL 到 Windows Obsidian 的手动同步脚本
+- 验证 sync_notes_to_windows.sh --dry-run 可正常列出同步内容
+```
 
 ## 笔记同步
 
